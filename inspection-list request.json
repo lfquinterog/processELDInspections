@@ -1,0 +1,13 @@
+//Spectra Metals Sales
+{
+  "companyId": 5110,
+  "endDate": "08-31-2023 10:00:00",
+  "startDate": "08-31-2023 09:45:00"
+}
+
+//Minniefield Demolition
+{
+  "companyId": 5995,
+  "endDate": "09-08-2023 23:59:59",
+  "startDate": "09-04-2023 00:00:00"
+}
